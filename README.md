@@ -10,14 +10,14 @@ Na avaliação, os testes seriam executados contra uma versão do método com er
 ### Como usar
 Chame o método **calculoDeNucleotideos** com a sequência que você quer analisar.
 ```js
-import com.example.DNANucleotideCounter;
-import java.util.Arrays;
-
-DNANucleotideCounter contador = new DNANucleotideCounter();
-int[] resultado = contador.calculoDeNucleotideos("AACGTBAGTA");
-
-System.out.println(Arrays.toString(resultado));
-// [4, 1, 2, 2, 1]
+  import com.example.DNANucleotideCounter;
+  import java.util.Arrays;
+  
+  DNANucleotideCounter contador = new DNANucleotideCounter();
+  int[] resultado = contador.calculoDeNucleotideos("AACGTBAGTA");
+  
+  System.out.println(Arrays.toString(resultado));
+  // [4, 1, 2, 2, 1]
 ```
 O resultado segue a ordem [A, C, G, T, inválidos]. Nesse exemplo, B é o único caractere inválido. Como ele representa exatamente 10% da sequência, a contagem ainda é retornada.
 
@@ -26,9 +26,9 @@ Se os caracteres inválidos passarem de 10%, o método retorna null. Se a entrad
 ### Como rodar os testes
 Com o JDK 11 ou superior e o Maven instalados, execute:
 ```js
-git clone https://github.com/LucasLuidy/DNANucleotideCounter.git
-cd DNANucleotideCounter
-mvn test
+  git clone https://github.com/LucasLuidy/dna-nucleotide-counter.git
+  cd dna-nucleotide-counter
+  mvn test
 ```
 Os testes usam **JUnit 5.8.2** e cobrem sequências válidas, letras minúsculas, entrada vazia e casos com exatamente 10% ou mais de 10% de caracteres inválidos.
 
